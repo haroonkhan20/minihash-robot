@@ -289,3 +289,5 @@ bash rpi_brain/setup_rpi.sh
 - Inspired by the [Hash Robotics humanoid series](https://github.com/hashrobotics-hr) by hashrobotics-hr
 - Original Jarvis AI voice assistant concept
 - 3D printed chassis designed and assembled from scratch
+#   I n t e r a c t i v e _ H u m a n o i d - R o b o t  
+ 
